@@ -18,3 +18,12 @@ In large-scale refinery pre-commissioning, tracking raw flange counts hides crit
 ## Key Analytical Findings
 - **Productivity Divergence:** While `UNIT-02` accelerated to `4.00` flanges/crew-day over the trailing 14 days, `UNIT-04` decelerated from `2.04` to `0.67` flanges/crew-day—projecting an ~81-day completion tail without crew reallocation from near-complete units (`UNIT-01` at 97%).
 - **Hidden Mechanical Complexity:** Fractionation Columns accounted for fewer joints than Allied Piping (`265` vs. `297`), yet represented nearly **1.7x the Normalized Joint Equivalent (NJE)** workload due to large-bore (24"–82") high-bolt-count manways.
+## Executive Dashboard Preview
+### 1. Executive Pre-Commissioning Overview
+![Executive Overview](1.png)
+
+### 2. Bottleneck & Crew Velocity Forecast
+![Bottleneck and Crew Forecast](2.png)
+
+### 3. Bolt Scope & Mechanical Complexity
+![Bolt Scope and Complexity](3.png)
